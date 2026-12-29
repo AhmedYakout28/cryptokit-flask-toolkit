@@ -1,0 +1,29 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies & build outputs
+node_modules/
+vendor/
+dist/
+build/
+.next/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.tsbuildinfo
+
+# OS / IDE / temp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.lnk
+.opencode/
+test-results/
